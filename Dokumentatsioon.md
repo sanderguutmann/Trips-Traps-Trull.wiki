@@ -1,2 +1,1 @@
-//*Dokumentatsioon*//
 Mina koostasin Androidi mängu nimega Trips Traps Trull. Kõigepealt tuli joonistada kaks paralleelset joont ja kaks sellega ristuvat paralleelset joont, et tekiks üheksast ruudust koosnev mänguväli. Siis tuli kordamööda hakata ruutudesse oma märke panema (0 ja X) nii, et saaks kirjutada kokku kolm märki ükskõik millisel suunal (vertikaalis, horisontaalis või diagonaalis). Kui see õnnestus, oli võitja teada. Alustada tuli kordamööda või alustas kaotaja. Mäng on enamasti mõeldud lastele aga piire peal pole seega kõik võivad mängida seda.
