@@ -1,1 +1,1 @@
-[Prototüüp](https://app.moqups.com/SanderG/2u33JrTbLd/edit/page/aa9df7b72)
+[Prototüüp](https://app.moqups.com/SanderG/2u33JrTbLd/view/page/aa9df7b72)
